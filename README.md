@@ -2,13 +2,16 @@
 
 Live site: https://jixsaw79.github.io/
 
-A free, static GitHub Pages portfolio documenting Shadman Ibtesham (Jixsaw)'s cybersecurity learning journey, projects, CTF participation, achievements, and Z-Society.
+A static GitHub Pages portfolio documenting Jixsaw's CSE and cybersecurity learning journey, practical projects, CTF participation, achievements, and work with Z-Society.
+
+**Live website:** https://jixsaw79.github.io/
 
 ## Site map
 
 - `index.html` — portfolio home, profile, activity, projects, roadmap, and contact links
 - `projects/index.html` — project directory and project links
-- `projects/bank-management-system/index.html` — project case study and planned reliability work
+- `projects/bank-management-system/index.html` — Bank Management System project case study
+- `projects/index.html` — project directory, including CTF Manager, Z-Society, and CivicSync AI
 - `writeups/index.html` — field-notes archive and publication standards
 - `achievements/index.html` — certificates and digital badge archive
 - `style.css` — shared visual system and responsive styles
@@ -48,7 +51,12 @@ This is a **zero-JavaScript** static site. The site uses a restrictive meta-deli
 
 ## Project documentation
 
-The Bank Management System page describes the intended project scope and planned improvements. It explicitly distinguishes planned work from tested implementation. Add a source link only after the code is published and verified.
+Project pages should distinguish implemented features from planned work and link to the corresponding source repository when one is available:
+
+- [Bank Management System](https://github.com/Jixsaw79/Bank-Management-System)
+- [CTF Manager](https://github.com/Jixsaw79/CTF-Manager)
+- [Z-Society](https://github.com/Jixsaw79/Z-Society)
+- [CivicSync AI](https://github.com/zarif-007/CivicSync-AI)
 
 ## Updating the site
 
